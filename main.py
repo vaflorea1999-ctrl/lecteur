@@ -55,7 +55,7 @@ def _extract_docx(data: bytes) -> str:
 
 
 def _ocr_pdf(url: str) -> str:
-    from mistralai import Mistral
+    from mistralai.client import Mistral
 
     api_key = os.environ.get("MISTRAL_CLIENT_API_KEY") or os.environ.get("MISTRAL_API_KEY")
     if not api_key:
